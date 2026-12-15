@@ -1,2 +1,5 @@
 # The_Opera_Phantom_ES
-¡Traducción del fangame de Mystic Messenger inspirado del Fantasma de la Ópera! Creador original "TsangFei"
+¡Traducción del fangame de Mystic Messenger inspirado en el Fantasma de la Ópera! 
+Creador del fangame "TsangFei"
+
+
